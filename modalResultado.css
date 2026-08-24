@@ -1,0 +1,110 @@
+/*========================== MODAL RESULTADO ==========================*/
+
+.modal-resultado{
+    width: 430px;
+    max-width: 90%;
+}
+
+/*========================== CUERPO ==========================*/
+
+.resultado-modal-body{
+    padding: 25px;
+}
+
+/*========================== RESULTADO PRINCIPAL ==========================*/
+
+.resultado-principal{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:25px 20px;
+    margin-bottom:20px;
+    border-radius:14px;
+    background:#f2fff7;
+    border:1px solid #b7e8cb;
+    color:#008f4c;
+    transition:0.25s;
+}
+
+.resultado-modal-titulo{
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.resultado-modal-monto{
+    font-size:32px;
+    font-weight:700;
+}
+
+/*========================== DETALLES ==========================*/
+
+.resultado-detalles{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.detalle-resultado{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    font-size:16px;
+    color:#334155;
+}
+
+.detalle-resultado strong{
+    font-size:17px;
+    font-weight:700;
+    color:#10233f;
+}
+
+.linea-resultado{
+    width:100%;
+    height:1px;
+    background:#e5e7eb;
+    margin:5px 0;
+}
+
+.resultado-final{
+    font-size:18px;
+    font-weight:700;
+}
+
+.resultado-final strong{
+    font-size:21px;
+    color:#008f4c;
+}
+
+#modal-total-ingresos{
+    color:#008f4c;
+}
+
+#modal-total-egresos{
+    color:#dc2626;
+}
+/*========================== ESTADO PÉRDIDA ==========================*/
+
+.resultado-principal.perdida{
+    background:#fff5f5;
+    border-color:#f5b5b5;
+    color:#dc2626;
+}
+
+.resultado-final strong.perdida{
+    color:#dc2626;
+}
+
+/*========================== ESTADO EQUILIBRADO ==========================*/
+
+.resultado-principal.equilibrado{
+    background:#f8fafc;
+    border-color:#d1d5db;
+    color:#475569;
+}
+
+.resultado-final.equilibrado strong{
+    color:#475569;
+}

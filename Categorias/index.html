@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias - Manejo de Cuentas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modalStyle.css">
+    <link rel="stylesheet" href="modalSeguridad.css">
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" href="/IMAGENES/favicon.png">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- ================= HEADER ================= -->
+        <header>
+            <div class="logo">
+                <img src="../IMAGENES/favicon.png" alt="Logo">
+                <span>Centro de Kinesiología</span>
+            </div>
+            <h1>Categorias - Profisika</h1>
+        </header>
+
+        <!-- ================= NAVEGACIÓN ================= -->
+        <nav>
+            <a class="item-nav" href="../index.html">🏠 Resumen</a>
+            <a class="item-nav activo" href="index.html">🏷️ Categorías</a>
+        </nav>
+
+        <!-- ================= CONTENIDO ================= -->
+        <main>
+            <section class="tarjetas">
+                <!-- INGRESOS -->
+                <div class="card ingresos">
+                    <div class="card-header verde">
+                        <div class="icono">📈</div>
+                        <h3>CATEGORÍAS INGRESOS</h3>
+                    </div>
+                    <div class="cabecera-tabla">
+                        <span>CATEGORÍA</span> <span>ACCIONES</span>
+                    </div>
+                    <div class="contenedor-categorias" id="contenedor-categorias-ingresos"></div>
+                    <button class="btn-agregar verde" id="btn-ingresos">✚</button>
+                </div>
+
+                <!-- EGRESOS -->
+                <div class="card egresos">
+                    <div class="card-header rojo">
+                        <div class="icono rojo-icono">📉</div>
+                        <h3>CATEGORÍAS EGRESOS</h3>
+                    </div>
+                    <div class="cabecera-tabla">
+                        <span>CATEGORÍA</span> <span>ACCIONES</span>
+                    </div>
+                    <div class="contenedor-categorias" id="contenedor-categorias-egresos">
+                        
+                    </div>
+                    <button class="btn-agregar rojo" id="btn-egresos">✚</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= MODAL AGREGAR CATEGORÍA ================= -->
+        <div class="modal-overlay" id="modal-categoria">
+            <div class="modal">
+                <!-- HEADER DEL MODAL -->
+                <div class="modal-header">
+                    <h2>Agregar categoría</h2>
+                    <button class="btn-cerrar" id="btn-cerrar-modal">✕</button>
+                </div>
+                <!-- CONTENIDO -->
+                <div class="modal-body">
+                    <label for="nombre-categoria">Nombre de la categoría</label>
+                    <input type="text" id="nombre-categoria" placeholder="Ej: Servicios" autocomplete="off">
+                </div>
+                <!-- BOTONES -->
+                <div class="modal-footer">
+                    <button class="btn-modal cancelar" id="btn-cancelar-modal">Cancelar</button>
+                    <button class="btn-modal agregar" id="btn-confirmar-categoria">Agregar</button>
+                </div>
+            </div>
+        </div>
+        <!-- ================= MODAL PREGUNTA DE SEGURIDAD ================= -->
+        <div class="modal-overlay-seguridad" id="modal-categoria-seguridad">
+            <div class="modal-seguridad">
+                <!-- HEADER DEL MODAL -->
+                <div class="modal-header-seguridad">
+                    <h2>¿Segura que quieres borrar la catergoría?</h2>
+                    <button class="btn-cerrar-seguridad" id="btn-cerrar-modal-seguridad">✕</button>
+                </div>
+                <!-- CONTENIDO -->
+                <div class="modal-body-seguridad">
+                    <button class="btn-modal-seguridad cancelar-seguridad" id="btn-no-borrar">Cancelar</button>
+                    <button class="btn-modal-seguridad agregar-seguridad" id="btn-confirmar-eliminacion">Borrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

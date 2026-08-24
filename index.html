@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo de Cuentas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="modalStyle.css">
+    <link rel="stylesheet" href="modalResultado.css">
+    <link rel="icon" type="image/png" href="/IMAGENES/favicon.png">
+</head>
+<body>
+    <div class="contenedor-total">
+        <!-- ================= HEADER ================= -->
+        <header>
+            <div class="logo-profisika">
+                <img src="../IMAGENES/favicon.png" alt="Logo">
+                <span>Centro de Kinesiología</span>
+            </div>
+            <h1>Manejo de cuentas - Profisika</h1>
+            <div class="header-derecha">
+                <input type="month" id="mes-seleccionado" min="2021-01">
+                <button class="resultado-header" id="resultado-header">
+                    <span class="resultado-titulo" id="resultado-titulo">Ganancia</span>
+                    <span class="resultado-monto" id="resultado-monto">$ 0</span>
+                    <span class="resultado-flecha" id="resultado-flecha">↗</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ================= NAVEGACIÓN ================= -->
+        <nav>
+            <a class="item-nav activo" href="index.html">🏠 Resumen</a>
+            <a class="item-nav" href="Categorias/index.html">🏷️ Categorías</a>
+        </nav>
+
+        <!-- ================= CONTENIDO ================= -->
+        <main>
+            <section class="box-tarjetas">
+                <!-- INGRESOS -->
+                <div class="tabla ingresos">
+                    <div class="titulo-tabla verde">
+                        <div class="icono verde-icono">↑</div>
+                        <h3>INGRESOS</h3>
+                        <strong id="total-ingresos-tabla">$ 0</strong>
+                    </div>
+                    <div class="contenedor-categorias" id="contenedor-categorias-ingresos"></div>
+                    <button class="btn-agregar-categoria" id="btn-agregar-categoria-ingresos">+ Agregar categoria a ingresos</button>
+                </div>
+                <!-- EGRESOS -->
+                <div class="tabla egresos">
+                    <div class="titulo-tabla rojo">
+                        <div class="icono rojo-icono">↓</div>
+                        <h3>EGRESOS</h3>
+                        <strong id="total-egresos-tabla">$ 0</strong>
+                    </div>
+                    <div class="contenedor-categorias" id="contenedor-categorias-egresos"></div>
+                    <button class="btn-agregar-categoria" id="btn-agregar-categoria-egresos">+ Agregar categoria a egresos</button>
+                </div>
+                
+            </section>
+        </main>
+        <div class="modal-overlay" id="modal-sumar-categoria">
+            <div class="modal">
+                <!-- HEADER DEL MODAL -->
+                <div class="modal-header">
+                    <h2 id="titulo-modal"></h2>
+                    <button class="btn-cerrar" id="btn-cerrar-modal">✕</button>
+                </div>
+                <!-- CONTENIDO -->
+                <div class="modal-body">
+                    <label for="categoria">Seleccioná una categoría</label>
+                    <select id="categoria">
+                        <option value="" selected disabled>Seleccionar categoría...</option>
+                    </select>
+                </div>
+                <!-- BOTONES -->
+                <div class="modal-footer">
+                    <button class="btn-modal cancelar" id="btn-cancelar-modal">Cancelar</button>
+                    <button class="btn-modal agregar" id="btn-confirmar-categoria">Agregar</button>
+                </div>
+            </div>
+        </div>
+
+                <!-- ================= MODAL RESULTADO ================= -->
+        <div class="modal-overlay" id="modal-resultado">
+            <div class="modal modal-resultado">
+                <!-- HEADER -->
+                <div class="modal-header">
+                    <h2>Resultado del mes</h2>
+                    <button class="btn-cerrar" id="btn-cerrar-resultado">✕</button>
+                </div>
+                <!-- CONTENIDO -->
+                <div class="resultado-modal-body">
+                    <div class="resultado-principal" id="resultado-principal">
+                        <span class="resultado-modal-titulo" id="resultado-modal-titulo">
+                            GANANCIA
+                        </span>
+                        <span class="resultado-modal-monto" id="resultado-modal-monto">
+                            $ 0
+                        </span>
+                    </div>
+                    <div class="resultado-detalles">
+                        <div class="detalle-resultado">
+                            <span>Ingresos</span>
+                            <strong id="modal-total-ingresos">$ 0</strong>
+                        </div>
+                        <div class="detalle-resultado">
+                            <span>Egresos</span>
+                            <strong id="modal-total-egresos">$ 0</strong>
+                        </div>
+                        <div class="linea-resultado"></div>
+                        <div class="detalle-resultado resultado-final">
+                            <span id="modal-resultado-label">Ganancia</span>
+                            <strong id="modal-resultado-final">$ 0</strong>
+                        </div>
+                    </div>
+                </div>
+                <!-- FOOTER -->
+                <div class="modal-footer">
+                    <button class="btn-modal cancelar" id="btn-cerrar-resultado-footer">
+                        Cerrar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
